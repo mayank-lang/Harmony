@@ -1,0 +1,104 @@
+.theme-effects {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 0;
+  overflow: hidden;
+}
+
+/* Cherry Blossoms */
+.cherry-blossoms .petal {
+  position: absolute;
+  top: -10%;
+  width: 12px;
+  height: 10px;
+  background: rgba(244, 114, 182, 0.4);
+  border-radius: 15px 0 15px 0;
+  animation: fall linear infinite;
+  filter: blur(2px);
+}
+
+@keyframes fall {
+  0% { transform: translateY(0) rotate(0deg) translateX(0); opacity: 0; }
+  10% { opacity: 0.6; }
+  90% { opacity: 0.6; }
+  100% { transform: translateY(110vh) rotate(360deg) translateX(50px); opacity: 0; }
+}
+
+/* Fireflies */
+.fireflies .firefly {
+  position: absolute;
+  width: 2px;
+  height: 2px;
+  border-radius: 50%;
+  animation: float ease-in-out infinite alternate;
+  filter: blur(1px);
+}
+
+.firefly.green {
+  background: rgba(16, 185, 129, 0.6);
+  box-shadow: 0 0 8px 2px rgba(52, 211, 153, 0.4);
+}
+
+.firefly.amber {
+  background: rgba(245, 158, 11, 0.6);
+  box-shadow: 0 0 8px 2px rgba(251, 191, 36, 0.4);
+}
+
+@keyframes float {
+  0% { transform: translateY(0) translateX(0); opacity: 0.05; }
+  50% { opacity: 0.5; }
+  100% { transform: translateY(-30px) translateX(30px); opacity: 0.05; }
+}
+
+/* Bubbles */
+.bubbles .bubble {
+  position: absolute;
+  bottom: -10%;
+  border-radius: 50%;
+  border: 1px solid rgba(45, 212, 191, 0.2);
+  background: rgba(20, 184, 166, 0.05);
+  animation: rise linear infinite;
+}
+
+@keyframes rise {
+  0% { transform: translateY(0) translateX(0); opacity: 0; }
+  20% { opacity: 0.4; }
+  80% { opacity: 0.4; }
+  100% { transform: translateY(-110vh) translateX(-40px); opacity: 0; }
+}
+
+/* Stars */
+.stars .star {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  background: rgba(255, 255, 255, 0.6);
+  border-radius: 50%;
+  animation: twinkle ease-in-out infinite alternate;
+}
+
+@keyframes twinkle {
+  0% { opacity: 0.05; transform: scale(0.8); box-shadow: none; }
+  100% { opacity: 0.5; transform: scale(1.2); box-shadow: 0 0 3px rgba(255,255,255,0.4); }
+}
+
+/* Lavender Dust */
+.lavender-dust .dust-mote {
+  position: absolute;
+  width: 3px;
+  height: 3px;
+  background: rgba(196, 181, 253, 0.5);
+  border-radius: 50%;
+  filter: blur(3px);
+  animation: drift ease-in-out infinite alternate;
+}
+
+@keyframes drift {
+  0% { transform: translate(0, 0) scale(1); opacity: 0.05; }
+  50% { opacity: 0.4; }
+  100% { transform: translate(40px, -40px) scale(1.5); opacity: 0.05; }
+}
